@@ -3,49 +3,50 @@ layout: default
 title: Support - Markdown Editor
 ---
 
-# Technical Support
+# Support | 技术支持
 
-## Frequently Asked Questions
+## Markdown Editor — Help & Support
 
-### What is Markdown Editor?
-Markdown Editor is a native, privacy-first Markdown editor designed for macOS and iOS. It provides a fast, distraction-free writing experience with real-time preview.
+### Getting Started
 
-### Which Markdown syntax is supported?
-The App supports standard CommonMark Markdown syntax, including:
-- Headings (H1-H6)
-- Bold, Italic, Strikethrough
-- Ordered and unordered lists
-- Code blocks and inline code
-- Links and images
-- Blockquotes
-- Tables
-- Horizontal rules
+1. **Create a document**: Click the "+" button in the sidebar or use ⌘N
+2. **Open existing files**: Use ⌘O or drag .md files into the app
+3. **Edit**: Type Markdown in the editor with real-time syntax highlighting
+4. **Preview**: Toggle between Edit / Preview / Split view using the toolbar
+5. **Save**: Documents auto-save, or press ⌘S to save manually
 
-### Where are my files stored?
-All files are stored locally on your device. The App uses your device's file system — no cloud uploads occur unless you explicitly use iCloud or other system-level sync.
+### Keyboard Shortcuts
 
-### Does the App collect any data?
-No. The App has a strict zero-data-collection policy. See our [Privacy Policy](privacy-policy) for details.
+| Shortcut | Action |
+|----------|--------|
+| ⌘N | New document |
+| ⌘O | Open file |
+| ⌘S | Save |
+| ⌘B | Bold |
+| ⌘I | Italic |
+| ⌘K | Insert link |
+| ⌘E | Inline code |
+| ⌘⇧K | Code block |
+| ⌘+ / ⌘- | Zoom in / out |
+| ⌘, | Preferences |
 
-### How do I export my documents?
-You can share your Markdown files using the system Share Sheet, or access them directly from Finder / Files app.
+### FAQ
 
-### The App crashed. What should I do?
-1. Make sure you are running the latest version from the App Store
-2. Restart the App
-3. If the issue persists, please report it via the channels below
+**Q: Where are my files stored?**
+A: Files are stored wherever you choose to save them — typically in your Documents folder. The app uses standard .md files that work with any text editor.
 
-## Report a Bug or Request a Feature
+**Q: Does the app collect any data?**
+A: No. Zero data collection. The app works 100% offline with no analytics, no accounts, no network requests.
 
-Please use GitHub Issues to report bugs or suggest new features:
+**Q: How do I export my document?**
+A: Use File → Export to save as HTML or plain text.
 
-👉 [Open an Issue](https://github.com/fokzibun/MarkdownEditor/issues/new)
+### Report a Bug
 
-## Contact
+Please report bugs via GitHub Issues:
+https://github.com/fokzibun/MarkdownEditor/issues
 
-- **Email**: [fokzibun@icloud.com](mailto:fokzibun@icloud.com)
-- **GitHub Issues**: [github.com/fokzibun/MarkdownEditor/issues](https://github.com/fokzibun/MarkdownEditor/issues)
+### System Requirements
 
----
-
-*We typically respond within 48 hours.*
+- macOS 14 (Sonoma) or later
+- Apple Silicon or Intel Mac
