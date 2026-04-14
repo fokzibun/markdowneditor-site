@@ -3,45 +3,51 @@ layout: default
 title: Privacy Policy - Markdown Editor
 ---
 
-# Privacy Policy
+# Privacy Policy | 隐私政策
 
-*Last updated: April 9, 2026*
+**Last updated: April 2026**
 
 ## Overview
 
-Markdown Editor ("the App") respects your privacy. This policy explains how the App handles your data.
+Markdown Editor is designed with privacy as a core principle. We do not collect, store, or transmit any of your personal data.
 
 ## Data Collection
 
-**The App does not collect, store, or transmit any personal data.**
+**We collect zero data.** Specifically:
 
-All documents, settings, and preferences are stored locally on your device only. No data is sent to any server, third-party service, or cloud storage unless you explicitly choose to use system-level features (such as iCloud sync provided by Apple).
+- ❌ No personal information is collected
+- ❌ No usage analytics or telemetry
+- ❌ No crash reports sent to external services
+- ❌ No advertising identifiers
+- ❌ No third-party SDKs that collect data
+- ❌ No network requests (the app works 100% offline)
+- ❌ No account or login system
+
+## File Access
+
+- Your Markdown files are stored **only on your device** (or in your iCloud Drive if you choose to enable sync in a future version).
+- The app accesses files only when you explicitly open them via the file picker or drag-and-drop.
+- File contents are never transmitted to any server.
+
+## App Sandbox
+
+Markdown Editor runs in Apple's App Sandbox. It can only access:
+- Files you explicitly grant access to (via Open/Save dialogs)
+- Your Documents folder (for document management)
 
 ## Third-Party Services
 
-The App does not integrate any third-party analytics, advertising, tracking, or data collection services.
-
-## Required Reason APIs
-
-The App may use certain Apple system APIs (such as file timestamps) solely for core functionality. These usages are declared in the App's Privacy Manifest (PrivacyInfo.xcprivacy) as required by Apple.
-
-## Data Storage
-
-- Documents: Stored in the App's sandbox or user-chosen locations
-- Preferences: Stored locally via UserDefaults
-- No database or cloud storage is used for personal data
+Markdown Editor does **not** integrate any third-party services, analytics tools, or advertising networks.
 
 ## Children's Privacy
 
-The App does not knowingly collect any information from children under 13.
+We do not knowingly collect data from children under 13. Since we collect no data at all, this is inherently satisfied.
 
 ## Changes to This Policy
 
-We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated revision date.
+If we update this privacy policy, the changes will be reflected in this document with an updated date.
 
 ## Contact
 
-If you have any questions about this Privacy Policy, please contact us:
-
-- Email: [fokzibun@icloud.com](mailto:fokzibun@icloud.com)
-- GitHub: [https://github.com/fokzibun/MarkdownEditor/issues](https://github.com/fokzibun/MarkdownEditor/issues)
+If you have questions about this privacy policy, please contact us at:
+- GitHub Issues: https://github.com/fokzibun/MarkdownEditor/issues
